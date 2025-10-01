@@ -1,0 +1,38 @@
+h1 {
+    color: green;
+}
+p {
+    font-style: italic;
+}
+.titulo {
+    color: red;
+    text-align: center;
+    font-size: 24px;
+}
+#caja1 {
+    background: yellow;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 15px;
+}
+#parrafo {
+    color: blue;
+    font-weight: bold;
+    border: 3px solid red;
+}
+#boton {
+    background: green;
+    color:white;
+    border-radius: 5px;
+    padding: 40px;
+}
+.bordeFondo {
+    border: 2px solid black;
+    background: lightgrey;
+}
+.esquinas {
+    border-radius: 15px;
+}
+.sombra {
+    box-shadow: 5px 5px 5px grey;
+}
